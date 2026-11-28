@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e7;
+    color: #3b1712;
+}
+
+
+/* Todas las secciones utilizan el mismo fondo */
+main {
+    background-color: #fff8e7;
+}
+
+/* Encabezado */
+.encabezado {
+    height: 90px;
+    background-color: #9d1c16;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    color: white;
+}
+
+.encabezado h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+/* Espacio para el logo */
+.espacio-logo {
+    width: 70px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px dashed #ffd447;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.espacio-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Botón hamburguesa */
+.boton-menu {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+/* Menú desplegable */
+.menu {
+    display: none;
+
+    position: absolute;
+    right: 8%;
+    top: 82px;
+
+    width: 210px;
+    background-color: #7a1612;
+    flex-direction: column;
+
+    border: 2px solid #f28c28;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.menu.activo {
+    display: flex;
+}
+
+.menu a {
+    padding: 16px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #c84b1c;
+}
+
+.menu a:hover {
+    background-color: #f28c28;
+    color: #3b1712;
+}
+
+/* Inicio */
+.inicio {
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    background-color: #f28c28;
+}
+
+.contenido-inicio {
+    max-width: 750px;
+}
+
+.frase {
+    color: #7a1612;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contenido-inicio h2 {
+    color: #3b1712;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.contenido-inicio p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* Espacio del slider */
+.slider-proximamente {
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 40px 20px;
+
+    background-color: #ffe28a;
+}
+
+/* Cuadro del slider */
+.slider-proximamente {
+    width: 86%;
+    max-width: 1000px;
+    min-height: 280px;
+
+    margin: 20px auto 80px;
+    padding: 50px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: #f28c28;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(59, 23, 18, 0.20);
+}
+
+.slider-proximamente h2 {
+    color: #3b1712;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.slider-proximamente p {
+    color: #3b1712;
+    font-size: 18px;
+}
+
+/* Introducción */
+.introduccion {
+    min-height: 500px;
+    padding: 100px 8%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    background-color: #fff8e7;
+}
+
+.introduccion h2,
+.nosotros h2 {
+    color: #9d1c16;
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.introduccion p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* Pie de página */
+footer {
+    min-height: 300px;
+    padding: 70px 8%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: #9d1c16;
+    color: white;
+}
+
+footer h2 {
+    color: #ffd447;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+footer .copyright {
+    margin-top: 45px;
+    color: #ffe8b6;
+    font-size: 15px;
+}
+
+/* Diseño para celulares */
+@media (max-width: 600px) {
+
+    .encabezado {
+        padding: 10px 5%;
+    }
+
+    .encabezado h1 {
+        font-size: 23px;
+    }
+
+    .menu {
+        right: 5%;
+    }
+
+    .contenido-inicio h2 {
+        font-size: 31px;
+    }
+
+    .contenido-inicio p {
+        font-size: 17px;
+    }
+
+    .introduccion,
+    .nosotros {
+        padding: 80px 7%;
+    }
+}
+
+/*
+---------------------------------------------------
+PARTE DE CSS DEL ABOUT US DE CHRISTIAN
+---------------------------------------------------
+*/
+footer {
+    min-height: 320px;
+    padding: 60px 8% 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: #9d1c16;
+    color: white;
+}
+
+footer h2 {
+    color: #ffd447;
+    margin-bottom: 30px;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.redes-sociales button {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 5px;
+    background-color: #fff8e7;
+    border: 3px solid #f28c28;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.redes-sociales button:hover {
+    background-color: #ffd447;
+    transform: scale(1.1);
+}
+
+.redes-sociales img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+footer p {
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+footer .copyright {
+    margin-top: 30px;
+    color: #ffd447;
+    font-size: 14px;
+}
+
+/* Diseño para celulares */
+@media (max-width: 600px) {
+
+    .redes-sociales {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .redes-sociales button {
+        width: 75px;
+        height: 75px;
+    }
+
+    .redes-sociales img {
+        width: 58px;
+        height: 58px;
+    }
+}
+
+
+/*
+---------------------------------------------------
+PARTE DE CSS DEL SLAIDER DE DUAN XD
+---------------------------------------------------
+*/
+
+/* Contenedor principal */
+.slider-container {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0px;
+  overflow: hidden; /* Oculta lo que sobra más allá de las vistas previas */
+  padding: 20px 0;
+}
+
+.slider {
+  width: 100%;
+}
+
+/* Pista que se moverá */
+.slider-track {
+  display: flex;
+  list-style: none;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Cada diapositiva */
+.slide {
+  position: relative;
+  min-width: 70%;
+  height: 400px;
+  /* Margen negativo: acerca las laterales hacia el centro */
+  margin: 0 -45px; 
+  border-radius: 12px; /* Opcional: un poco de borde redondeado ayuda al efecto */
+  overflow: hidden;
+  
+  /* Capa inferior para las imágenes de los costados */
+  z-index: 1;
+  
+  /* Efecto para las imágenes laterales (más pequeñas y un poco oscuras) */
+  transform: scale(0.85);
+  opacity: 0.85;
+  filter: brightness(0.7); /* Las oscurece un poco para dar profundidad */
+  transition: transform 0.5s ease, opacity 0.5s ease, filter 0.5s ease;
+}
+
+/* Efecto para la imagen central (activa) */
+.slide.active {
+  /* Capa superior: se coloca POR ENCIMA de las laterales */
+  z-index: 5;
+  
+  transform: scale(1);
+  opacity: 1;
+  filter: brightness(1);
+  /* Sombra pronunciada para que parezca flotar sobre las de los lados */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.65);
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* Botones de navegación */
+.prev-btn,
+.next-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(25px); 
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.616);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.prev-btn:hover,
+.next-btn:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn {
+  left: 20px;
+}
+
+.next-btn {
+  right: 20px;
+}
