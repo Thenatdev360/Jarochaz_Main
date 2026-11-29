@@ -21,12 +21,13 @@
         <h1>JAROCHAZ</h1>
 
         <!-- Menú hamburguesa -->
-        <button class="boton-menu" id="botonMenu">
+        <button class="boton-menu" id="botonMenu" type="button">
             ☰
         </button>
 
         <nav class="menu" id="menu">
             <a href="#introduccion">Introducción</a>
+            <a href="#productos">Productos</a>
             <a href="#nosotros">Sobre nosotros</a>
         </nav>
 
@@ -54,13 +55,138 @@
 
     </section>
 
+<!--Sección de menu de productos-->
+<section class="productos" id="productos">
+    <div class="encabezado-productos">
+        <h2>Nuestros productos</h2>
+
+        <p>
+            Conoce algunas de las botanas vegetales que formarán
+            parte del proyecto JAROCHAZ.
+        </p>
+    </div>
+
+    <div class="lista-productos">
+
+        <article class="tarjeta-producto">
+            <h3>Papachips Clásicas</h3>
+
+            <button
+                class="imagen-producto boton-producto"
+                type="button"
+                aria-label="Ver detalles de Papachips Clásicas"
+                data-nombre="Papachips Clásicas"
+                data-descripcion="Chips delgadas de papa con corte tradicional, textura crujiente y un ligero toque de sal.">
+
+                <span class="texto-imagen">Próximamente</span>
+                <span class="precio-producto">$25 MXN</span>
+            </button>
+
+            <p>
+                Chips delgadas de papa con corte tradicional,
+                textura crujiente y un ligero toque de sal.
+            </p>
+        </article>
+
+        <article class="tarjeta-producto">
+            <h3>Papachips Geométricas</h3>
+
+            <button
+                class="imagen-producto boton-producto"
+                type="button"
+                aria-label="Ver detalles de Papachips Geométricas"
+                data-nombre="Papachips Geométricas"
+                data-descripcion="Botanas de papa con formas geométricas, textura crujiente y una presentación original.">
+
+                <span class="texto-imagen">Próximamente</span>
+                <span class="precio-producto">$30 MXN</span>
+            </button>
+
+            <p>
+                Botanas de papa con formas geométricas, textura
+                crujiente y una presentación original.
+            </p>
+        </article>
+
+        <article class="tarjeta-producto">
+            <h3>Crujientes de Camote</h3>
+
+            <button
+                class="imagen-producto boton-producto"
+                type="button"
+                aria-label="Ver detalles de Crujientes de Camote"
+                data-nombre="Crujientes de Camote"
+                data-descripcion="Láminas de camote crujientes con sabor ligeramente dulce y una combinación suave de especias.">
+
+                <span class="texto-imagen">Próximamente</span>
+                <span class="precio-producto">$28 MXN</span>
+            </button>
+
+            <p>
+                Láminas de camote crujientes con sabor ligeramente
+                dulce y una combinación suave de especias.
+            </p>
+        </article>
+
+        <article class="tarjeta-producto">
+            <h3>Chips de Betabel</h3>
+
+            <button
+                class="imagen-producto boton-producto"
+                type="button"
+                aria-label="Ver detalles de Chips de Betabel"
+                data-nombre="Chips de Betabel"
+                data-descripcion="Chips de betabel de color intenso, corte fino y un sabor vegetal ligeramente dulce.">
+
+                <span class="texto-imagen">Próximamente</span>
+                <span class="precio-producto">$30 MXN</span>
+            </button>
+
+            <p>
+                Chips de betabel de color intenso, corte fino
+                y un sabor vegetal ligeramente dulce.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<div
+    class="modal-producto"
+    id="modalProducto"
+    aria-hidden="true">
+
+    <div class="fondo-modal" id="fondoModal"></div>
+
+    <div
+        class="contenido-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tituloModal">
+
+        <button
+            class="cerrar-modal"
+            id="cerrarModal"
+            type="button"
+            aria-label="Cerrar detalles">
+            ×
+        </button>
+
+        <h2 id="tituloModal">Detalles del producto</h2>
+
+        <h3 id="nombreProductoModal"></h3>
+
+        <p id="descripcionProductoModal"></p>
+    </div>
+</div>
+
     <!-- Slider por Duan (primer avanze equipo xd) -->
     <section class="slider-proximamente">
         <div class="slider-container">
         <div class="slider">
         <ul class="slider-track">
         <li class="slide active">
-        <img src="sources/imagen1.jpeg" alt="Des1">
+        <img src="sources/imagen1.jpeg" alt="Estudiante preparando vegetales en el laboratorio">
         </li>
         <li class="slide">
         <img src="sources/imagen2.jpeg" alt="Descripción 2">
@@ -69,13 +195,14 @@
         <img src="sources/imagen3.jpeg" alt="Descripción 3">
         </li>
         </ul>
-  </div>
+    </div>
 
-  <!-- Controles opcionales (botones o flechas) -->
-  <button class="prev-btn">&#10094;</button>
-  <button class="next-btn">&#10095;</button>
+    <!-- Controles opcionales (botones o flechas) -->
+    <button class="prev-btn">&#10094;</button>
+    <button class="next-btn">&#10095;</button>
+
+    </div>
     </section>
-
 
 </main>
 

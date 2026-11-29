@@ -25,7 +25,6 @@ Debajo de aqui estara todo el codigo del slaider en javascript para despues adap
 html y al css
 ---------------------------------------------------
 */
-
 const track = document.querySelector('.slider-track');
 const originalSlides = Array.from(document.querySelectorAll('.slide'));
 const nextBtn = document.querySelector('.next-btn');
@@ -98,6 +97,8 @@ function moveSlide(direction) {
   }, 550);
 }
 
+
+
 // Funciones para controlar el avance automático
 function startAutoPlay() {
   stopAutoPlay(); // Evita duplicar intervalos
@@ -153,3 +154,77 @@ window.addEventListener('resize', () => updateSlider(false));
 // Inicializar posición e iniciar avance automático
 updateSlider(false);
 startAutoPlay();
+
+/**
+ * Sección de productos (codigo nuevo de nat)
+ **/ 
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const modalProducto = document.getElementById("modalProducto");
+    const fondoModal = document.getElementById("fondoModal");
+    const cerrarModal = document.getElementById("cerrarModal");
+
+    const nombreModal = document.getElementById(
+        "nombreProductoModal"
+    );
+
+    const descripcionModal = document.getElementById(
+        "descripcionProductoModal"
+    );
+
+    const botonesProductos = document.querySelectorAll(
+        ".boton-producto"
+    );
+
+    let ultimoBotonSeleccionado = null;
+
+    function abrirDetallesProducto(boton) {
+        ultimoBotonSeleccionado = boton;
+
+        nombreModal.textContent = boton.dataset.nombre;
+        descripcionModal.textContent = boton.dataset.descripcion;
+
+        modalProducto.classList.add("activo");
+        modalProducto.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-abierto");
+
+        cerrarModal.focus();
+    }
+
+    function cerrarDetallesProducto() {
+        modalProducto.classList.remove("activo");
+        modalProducto.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-abierto");
+
+        if (ultimoBotonSeleccionado) {
+            ultimoBotonSeleccionado.focus();
+        }
+    }
+
+    botonesProductos.forEach(function (boton) {
+        boton.addEventListener("click", function () {
+            abrirDetallesProducto(boton);
+        });
+    });
+
+    cerrarModal.addEventListener(
+        "click",
+        cerrarDetallesProducto
+    );
+
+    fondoModal.addEventListener(
+        "click",
+        cerrarDetallesProducto
+    );
+
+    document.addEventListener("keydown", function (evento) {
+        if (
+            evento.key === "Escape" &&
+            modalProducto.classList.contains("activo")
+        ) {
+            cerrarDetallesProducto();
+        }
+    });
+});
