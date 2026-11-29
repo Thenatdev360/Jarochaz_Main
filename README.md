@@ -1,102 +1,134 @@
-# JAROCHAZ - Botanas vegetales
+# JAROCHAZ
 
-Sitio web informativo del proyecto escolar **JAROCHAZ**, una propuesta de emprendimiento enfocada en el desarrollo de botanas elaboradas con papa y otros vegetales.
+Sitio web informativo del proyecto escolar **JAROCHAZ**, una propuesta de emprendimiento dedicada al desarrollo de botanas elaboradas con papa y otros vegetales.
 
-> **“El sabor de Veracruz que se atreve a innovar”**
+> El sabor de Veracruz que se atreve a innovar.
 
 ## Descripción
 
-JAROCHAZ integra el trabajo de distintas áreas de bachillerato para diseñar, experimentar y evaluar una línea piloto de botanas vegetales. El proyecto contempla la creación de prototipos, el registro de pruebas, el análisis de resultados, el cálculo de costos y el desarrollo de la identidad de la marca.
+La página presenta la introducción del proyecto JAROCHAZ y una galería fotográfica del proceso inicial de preparación de los vegetales. Su diseño utiliza una paleta de colores cálidos inspirada en la identidad de la marca y se adapta a computadoras y dispositivos móviles.
 
-La página web tiene como finalidad presentar el proyecto, comunicar sus objetivos y mostrar de manera clara sus avances, productos y resultados.
+El sitio está desarrollado únicamente con **HTML, CSS y JavaScript puro**. No utiliza frameworks, gestores de paquetes, bases de datos ni servicios externos.
 
-## Objetivo
+## Funcionalidades actuales
 
-Desarrollar una propuesta de botanas vegetales innovadora y financieramente fundamentada, utilizando evidencia obtenida mediante pruebas de laboratorio, análisis matemático, herramientas contables y recursos digitales.
-
-## Áreas participantes
-
-- **Laboratorio:** elaboración y evaluación de prototipos.
-- **Matemáticas:** medición de rendimiento, proporciones y aceptación.
-- **Contabilidad:** análisis de costos, precio de venta y punto de equilibrio.
-- **TIC:** identidad visual, recursos digitales, formularios y códigos QR.
-
-## Prototipos propuestos
-
-- Chips clásicos de papa.
-- Botanas de papa con formas geométricas.
-- Alternativas elaboradas con camote, betabel o zanahoria.
-
-La selección final dependerá de la disponibilidad de materias primas, la seguridad del proceso y los resultados de las pruebas.
-
-## Características del sitio
-
-- Presentación de la marca JAROCHAZ.
-- Información general del proyecto.
-- Navegación adaptable para computadoras y dispositivos móviles.
-- Espacios para mostrar productos, avances y próximos contenidos.
-- Acceso a redes sociales y medios de contacto.
+- Encabezado fijo con el logotipo y nombre de JAROCHAZ.
+- Menú hamburguesa desplegable.
+- Navegación interna hacia las secciones **Introducción** y **Sobre nosotros**.
+- Desplazamiento suave entre secciones.
+- Carrusel infinito con tres imágenes.
+- Cambio automático de imagen cada 6 segundos.
+- Botones para avanzar o retroceder manualmente.
+- Pausa automática del carrusel al colocar el cursor encima.
+- Pausa cuando la pestaña del navegador queda en segundo plano.
+- Reajuste del carrusel al cambiar el tamaño de la ventana.
+- Pie de página con accesos a Instagram, TikTok, Facebook y WhatsApp.
+- Diseño adaptable para pantallas de hasta 600 px de ancho.
 
 ## Tecnologías utilizadas
 
-- HTML5
-- CSS3
-- JavaScript
+- **HTML5:** estructura y contenido del sitio.
+- **CSS3:** diseño, colores, adaptación móvil y efectos visuales.
+- **JavaScript:** menú hamburguesa y funcionamiento del carrusel.
 
 ## Estructura del proyecto
 
 ```text
-JAROCHAZ/
+Jarochaz/
 ├── index.html
+├── README.md
 ├── css/
 │   └── style_sheet.css
 ├── js/
 │   └── functions.js
 └── sources/
     ├── logo_01.png
-    └── recursos-del-sitio
+    ├── imagen1.jpeg
+    ├── imagen2.jpeg
+    ├── imagen3.jpeg
+    ├── instagram_logo.png
+    ├── tiktok_logo.png
+    ├── facebook_logo.png
+    └── whatsapp_logo.png
 ```
 
-> La estructura puede variar según la versión actual de la página.
+### Archivos principales
 
-## Cómo abrir el proyecto
+| Archivo | Función |
+| --- | --- |
+| `index.html` | Contiene la estructura, los textos, el carrusel y el pie de página. |
+| `css/style_sheet.css` | Define la identidad visual, el menú, el carrusel, el pie y la adaptación móvil. |
+| `js/functions.js` | Controla el menú desplegable y el carrusel infinito. |
+| `sources/` | Almacena el logotipo, las fotografías y los iconos de redes sociales. |
 
-1. Descarga o clona la carpeta del proyecto.
-2. Conserva la estructura de carpetas para que los estilos, scripts e imágenes carguen correctamente.
-3. Abre el archivo `index.html` en un navegador web.
+## Cómo ejecutar el sitio
 
-También puedes utilizar una extensión de servidor local, como **Live Server**, para visualizar los cambios automáticamente durante el desarrollo.
+El proyecto no requiere instalación ni compilación.
 
-## Ejecución con Live Server
+1. Descarga o clona el repositorio.
+2. Conserva la estructura original de carpetas.
+3. Abre `index.html` en un navegador moderno.
 
-1. Abre la carpeta del proyecto en Visual Studio Code.
+También puede ejecutarse mediante un servidor local. Por ejemplo, con la extensión **Live Server** de Visual Studio Code:
+
+1. Abre la carpeta `Jarochaz` en Visual Studio Code.
 2. Instala la extensión **Live Server**.
 3. Haz clic derecho sobre `index.html`.
 4. Selecciona **Open with Live Server**.
 
-## Resultados esperados del proyecto
+## Funcionamiento del carrusel
 
-- Una identidad visual inspirada en Veracruz.
-- Una línea piloto documentada de botanas vegetales.
-- Fichas técnicas y bitácoras de laboratorio.
-- Tablas y gráficas de rendimiento y aceptación.
-- Un análisis de costos y viabilidad financiera.
-- Recursos digitales para comunicar los resultados.
+El carrusel toma los elementos con la clase `.slide`, clona dos imágenes al inicio y dos al final y desplaza la pista `.slider-track` mediante transformaciones CSS. Esta técnica permite simular un recorrido continuo en ambas direcciones.
 
-## Seguridad e inocuidad
+La imagen central recibe la clase `.active`, que aumenta su escala, brillo y profundidad visual. El avance automático utiliza un intervalo de 6 segundos y se reinicia después de usar cualquiera de los botones de navegación.
 
-Los prototipos deben elaborarse con supervisión docente, prácticas adecuadas de higiene e identificación de ingredientes y posibles alérgenos. Este proyecto tiene fines educativos; cualquier comercialización futura requerirá revisar las disposiciones sanitarias y de etiquetado aplicables.
+## Personalización
 
-## Equipo asesor
+### Cambiar las imágenes
 
-- Christian Uziel Culebro Juárez
-- Mariana Vidaña Ortiz
-- Luz del Carmen Silva Chima
+Sustituye los archivos `imagen1.jpeg`, `imagen2.jpeg` e `imagen3.jpeg` dentro de `sources/`, o modifica sus rutas en `index.html`.
 
-## Estado del proyecto
+Si agregas o eliminas diapositivas, conserva esta estructura:
 
-Proyecto académico en desarrollo.
+```html
+<li class="slide">
+    <img src="sources/nueva-imagen.jpeg" alt="Descripción de la imagen">
+</li>
+```
+
+### Cambiar el tiempo automático
+
+Edita la constante `autoPlayDelay` en `js/functions.js`. El valor está expresado en milisegundos:
+
+```javascript
+const autoPlayDelay = 6000;
+```
+
+### Cambiar los enlaces sociales
+
+En `index.html`, reemplaza las direcciones genéricas de `window.open(...)` con las cuentas oficiales de JAROCHAZ.
+
+## Estado actual
+
+La página se encuentra en desarrollo. La versión entregada ya incluye la introducción, el carrusel, el menú adaptable y el pie de página. Permanecen pendientes:
+
+- Agregar la información de los integrantes en **Sobre nosotros**.
+- Reemplazar los enlaces generales de las plataformas por perfiles oficiales.
+- Mejorar los textos alternativos de las fotografías del carrusel.
+- Incorporar nuevas secciones conforme avance el proyecto.
+
+## Colaboración documentada en el código
+
+- Menú y estructura inicial: Natanael y Freddy.
+- Carrusel: Duan.
+- Sección **Sobre nosotros** y estilos del pie: Christian.
+
+## Consideraciones del proyecto
+
+JAROCHAZ contempla la elaboración de prototipos de chips de papa y otros vegetales, como camote, betabel o zanahoria. Toda preparación y degustación debe realizarse con supervisión docente, higiene adecuada e identificación de ingredientes y posibles alérgenos.
+
+Antes de considerar la venta del producto será necesario revisar los requisitos sanitarios, de conservación y de etiquetado aplicables.
 
 ---
 
-**JAROCHAZ** - Proyecto interdisciplinario de botanas vegetales.
+**JAROCHAZ - Botanas vegetales**
